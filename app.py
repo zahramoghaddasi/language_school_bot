@@ -6,6 +6,10 @@ from datetime import datetime, timedelta
 import os
 from functools import wraps
 import re
+from dotenv import load_dotenv
+
+
+load_dotenv()
 
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
@@ -1263,3 +1267,4 @@ if __name__ == '__main__':
     print(" ربات سیستم مدیریت آموزشگاه فعال است...")
 
     bot.polling(none_stop=True, timeout=30)
+
